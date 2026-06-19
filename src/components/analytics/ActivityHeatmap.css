@@ -1,0 +1,78 @@
+.activity-heatmap {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.heatmap-container {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.heatmap-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.heatmap-spacer {
+  height: 0;
+}
+
+.heatmap-day-label {
+  font-size: 0.625rem;
+  color: var(--text-tertiary);
+  height: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.heatmap-grid {
+  display: flex;
+  gap: 4px;
+}
+
+.heatmap-column {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.heatmap-cell {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.heatmap-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.heatmap-label {
+  font-size: 0.625rem;
+  color: var(--text-tertiary);
+}
+
+.heatmap-scale {
+  display: flex;
+  gap: 3px;
+}
+
+.scale-cell {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+}

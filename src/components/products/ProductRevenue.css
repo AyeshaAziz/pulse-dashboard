@@ -1,0 +1,33 @@
+.product-revenue-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.product-revenue-card .chart-area {
+  margin-top: 16px;
+}
+
+.product-revenue-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.product-revenue-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.6875rem;
+  color: var(--text-secondary);
+}
+
+.product-revenue-legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}

@@ -1,0 +1,19 @@
+.analytics-page {
+  animation: fadeIn 0.4s ease;
+}
+
+.analytics-grid {
+  margin-bottom: 24px;
+}
+
+.analytics-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .analytics-two-col {
+    grid-template-columns: 1fr;
+  }
+}
